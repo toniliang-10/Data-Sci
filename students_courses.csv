@@ -1,0 +1,8 @@
+StudentID,Name,Email,Course,Credits,Grade
+101,Alice,alice@univ.edu,CSE114,3,92
+101,Alice,alice@univ.edu,MAT125,4,88
+102,Bob,bob@univ.edu,CSE114,3,85
+102,Bob,bob@univ.edu,MAT125,4,82
+103,Clara,clara@univ.edu,CSE114,3,88
+103,Clara,clara@univ.edu,MAT125,4,91
+104,David,david@univ.edu,CSE114,3,90
