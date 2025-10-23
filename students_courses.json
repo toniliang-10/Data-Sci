@@ -1,0 +1,65 @@
+[
+    {
+        "StudentID": 101,
+        "Name": "Alice",
+        "Email": "alice@univ.edu",
+        "Courses": [
+            {
+                "Course": "CSE114",
+                "Credits": 3,
+                "Grade": 92
+            },
+            {
+                "Course": "MAT125",
+                "Credits": 4,
+                "Grade": 88
+            }
+        ]
+    },
+    {
+        "StudentID": 102,
+        "Name": "Bob",
+        "Email": "bob@univ.edu",
+        "Courses": [
+            {
+                "Course": "CSE114",
+                "Credits": 3,
+                "Grade": 85
+            },
+            {
+                "Course": "MAT125",
+                "Credits": 4,
+                "Grade": 82
+            }
+        ]
+    },
+    {
+        "StudentID": 103,
+        "Name": "Clara",
+        "Email": "clara@univ.edu",
+        "Courses": [
+            {
+                "Course": "CSE114",
+                "Credits": 3,
+                "Grade": 88
+            },
+            {
+                "Course": "MAT125",
+                "Credits": 4,
+                "Grade": 91
+            }
+        ]
+    },
+    {
+        "StudentID": 104,
+        "Name": "David",
+        "Email": "david@univ.edu",
+        "Courses": [
+            {
+                "Course": "CSE114",
+                "Credits": 3,
+                "Grade": 90
+            }
+        ]
+    }
+]
